@@ -1,11 +1,7 @@
 
-class Corn:
+from farm.crop import Crop
 
-    def __init__(self):
-        self.grains=0
+class Corn(Crop):
 
     def water(self):
         self.grains += 10
-
-    def ripe(self):
-        return self.grains >= 15

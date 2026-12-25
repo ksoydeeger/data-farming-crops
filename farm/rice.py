@@ -1,14 +1,10 @@
 
-class Rice():
+from farm.crop import Crop
 
-    def __init__(self):
-        self.grains=0
+class Rice(Crop):
 
     def water(self):
         self.grains += 5
-
-    def ripe(self):
-        return self.grains >= 15
 
     def transplant(self):
         self.grains += 10
