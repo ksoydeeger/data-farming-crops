@@ -1,7 +1,7 @@
 """
 Module: farming_diary
-This script simulates a farming diary where different crops (corn and rice) are grown, watered,
-and checked for ripeness.
+This script simulates a farming diary where different crops (corn and rice) are grown,
+watered, and checked for ripeness.
 """
 
 from farm.corn import Corn
@@ -16,14 +16,15 @@ corn = Corn()
 # 2. Water the corn crop
 corn.water()
 
-# 3. Print "The corn crop produced ## grains"
+# 3. Print the number of grains
 print(f"The corn crop produced {corn.grains} grains")
 
-# 4. Print "The corn crop is ripe" or "The corn crop is not ripe"
+# 4. Check if the corn crop is ripe
 if corn.ripe():
     print("The corn crop is ripe")
 else:
     print("The corn crop is not ripe")
+
 
 print("\n\n📝 Day Two: Rice")
 
@@ -36,10 +37,10 @@ rice.water()
 # 3. Transplant the rice crop
 rice.transplant()
 
-# 4. Print "The rice crop produced ## grains"
+# 4. Print the number of grains
 print(f"The rice crop produced {rice.grains} grains")
 
-# 5. Print "The rice crop is ripe" or "The rice crop is not ripe"
+# 5. Check if the rice crop is ripe
 if rice.ripe():
     print("The rice crop is ripe")
 else:
